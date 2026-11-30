@@ -28,8 +28,7 @@ footer {
 header {
     display: grid;
     grid-template-columns: 150px 1fr;
-    background-color: var(--accent1-color);
-    color: white;
+    background-color: rgb(202, 200, 200);
     opacity: 75%;
     align-items: center;
     max-width: 840px;
